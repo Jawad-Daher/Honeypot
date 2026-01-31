@@ -1,0 +1,3 @@
+{"time": "2026-01-05T10:09:01.095057", "ip": "127.0.0.1", "username": "yousefoya", "password": "222", "commands": ["ls", "pwd", "whoami", "uname -a", "nmap -sV 192.168.1.0/24"]}
+{"time": "2026-01-05T10:10:53.807336", "ip": "127.0.0.1", "username": "Yazan", "password": "yax", "commands": ["whoami", "pwd", "cd /", "cd /home", "uname", "uname -a", "test", "rm -rf /", "mv * /"]}
+{"time": "2026-01-05T10:11:52.687871", "ip": "127.0.0.1", "username": "Zena", "password": "zezo", "commands": ["whoami", "pwd", "ls", "ls", "ls", "ls /", "ls /home", "ls /", "sudo rm * /", "cat /etc/passwd", "sudo cat /etc/passwd"]}
